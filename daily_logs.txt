@@ -1,0 +1,75 @@
+==============================================
+             27 - REBUILD
+              DAILY LOG #000
+==============================================
+
+Date: 31-12-2026
+Track: Python
+Status: IN PROGRESS
+
+TOPICS PRACTISED
+----------------
+
+1. BASIC INPUT AND OUTPUT
+   - Using input()
+   - Accepting string input
+   - Type conversion using int()
+   - Displaying output using print()
+   - Basic output formatting
+
+2. BASIC CALCULATOR
+   - Accepting two numerical inputs
+   - Using match-case statements
+   - Implementing arithmetic operations:
+     Addition, Subtraction, Division,
+     Multiplication and Modulo
+   - Handling invalid menu choices
+
+   Issue identified:
+   - Variable mismatch: a and b were used
+     instead of n1 and n2.
+   - Modulo operation needs % instead of //.
+
+3. AGE CALCULATOR
+   - Practised integer input and arithmetic.
+   - Explored calculations involving the year 2027.
+
+   Improvement required:
+   - Correct the calculation to distinguish
+     birth year from future age.
+
+4. AREA AND PERIMETER OF A RECTANGLE
+   - Topic introduced.
+   - Implementation pending.
+
+----------------------------------------------
+
+TODAY'S LEARNING
+----------------------------------------------
+
+- Practised Python input and output.
+- Used integer type conversion.
+- Applied conditional branching with match-case.
+- Practised basic arithmetic operations.
+- Identified variable naming and operator mistakes.
+
+NEXT STEPS
+----------------------------------------------
+
+- Correct and test the calculator.
+- Complete the rectangle area and perimeter program.
+- Practise more input/output problems.
+- Progress towards independent problem solving.
+
+----------------------------------------------
+
+REBUILD PRINCIPLE:
+
+Understand the code.
+Identify the mistakes.
+Fix the mistakes.
+Practise until the logic becomes natural.
+
+==============================================
+END OF DAILY LOG #000
+==============================================
