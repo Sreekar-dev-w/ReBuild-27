@@ -34,10 +34,25 @@
 
 """3.Age Calculator : """
 
-age = int(input("Enter your age : "))
-print("Your Age in 2027 Approx will be : ",(2027-age))
+# year = int(input("Enter your birth year : "))
+# age = 2027-year
+# print("Your Age in 2027 Approx will be : ",age)
 
 """4.Area & Perimeter of a Rectangle : """
+
+# l=int(input("Enter length of the rectangle : "))
+# b=int(input("Enter breadth of the rectangle : "))
+# print("Area of the rectangle : ",l*b)
+# print("Perimeter of the rectangle : ",2*(l+b))
+
+"""5.Temparature Conversion : """
+
+# cel = int(input("Enter the temparature in celsius : "))
+# temp_in_farn = (9/5)*cel + 32
+# print("The temparature in farenheit : ",temp_in_farn)
+
+
+
 
 
 
